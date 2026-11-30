@@ -8,7 +8,7 @@ Dành cho tiệc cưới, hội nghị, sự kiện doanh nghiệp.
 </p>
 
 <p align="center">
-<a href="https://vj-ultra.github.io/vj-vituarl-home/"><b>Trang chủ</b></a> ·
+<a href="https://vj-vituarl-home.phanhuy121096.workers.dev/"><b>Trang chủ</b></a> ·
 <a href="https://github.com/VJ-Ultra/vj-vituarl-releases/releases/latest"><b>Tải bản mới nhất</b></a> ·
-<a href="https://vj-ultra.github.io/vj-vituarl-home/#bang-gia"><b>Bảng giá</b></a>
+<a href="https://vj-vituarl-home.phanhuy121096.workers.dev/#bang-gia"><b>Bảng giá</b></a>
 </p>
